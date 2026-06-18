@@ -1,0 +1,405 @@
+/* =========================
+   GOOGLE FONT
+========================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+/* =========================
+   RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #b8e63f;
+  min-height: 100vh;
+  padding: 40px;
+  transition: 0.3s ease;
+}
+
+/* =========================
+   DARK / LIGHT THEME
+========================= */
+
+body[data-theme="dark"] {
+  background: #b8e63f;
+}
+
+body[data-theme="light"] {
+  background: #ececec;
+}
+
+body[data-theme="light"] .app-container {
+  background: #ffffff;
+  color: #111;
+}
+
+body[data-theme="light"] .task-item {
+  background: #111;
+  color: white;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.app-container {
+  position: relative;
+  max-width: 1200px;
+  margin: auto;
+  background: #000;
+  color: #fff;
+  border-radius: 35px;
+  padding: 40px;
+  overflow: hidden;
+}
+
+/* =========================
+   DECORATIVE SHAPES
+========================= */
+
+.shape {
+  position: absolute;
+  background: #627f22;
+  z-index: 1;
+}
+
+.shape-top {
+  width: 160px;
+  height: 160px;
+  right: -25px;
+  top: -25px;
+  border-radius: 50%;
+}
+
+.shape-bottom {
+  width: 170px;
+  height: 170px;
+  left: -40px;
+  bottom: -40px;
+  border-radius: 50%;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.header h1 {
+  font-size: 3rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.theme-btn {
+  position: absolute;
+  right: 0;
+  width: 50px;
+  height: 50px;
+  border: none;
+  border-radius: 50%;
+  background: #b8e63f;
+  color: #000;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.theme-btn:hover {
+  transform: scale(1.1);
+}
+
+/* =========================
+   FORM
+========================= */
+
+.task-form-section {
+  position: relative;
+  z-index: 2;
+}
+
+#taskForm {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+#taskInput {
+  flex: 1;
+  min-width: 300px;
+}
+
+#taskInput,
+#searchInput,
+#category,
+#filterCategory {
+  background: #0e1016;
+  color: #fff;
+  border: none;
+  outline: none;
+  padding: 16px 22px;
+  border-radius: 50px;
+  font-size: 15px;
+}
+
+#category,
+#filterCategory {
+  min-width: 170px;
+  cursor: pointer;
+}
+
+#addTaskBtn {
+  border: none;
+  background: #c8f040;
+  color: #000;
+  font-weight: 700;
+  padding: 16px 28px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#addTaskBtn:hover {
+  transform: translateY(-2px);
+}
+
+/* =========================
+   SEARCH FILTER
+========================= */
+
+.search-filter-section {
+  margin-top: 25px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+#searchInput {
+  flex: 1;
+}
+
+#clearAllBtn {
+  border: none;
+  background: #ff4f71;
+  color: white;
+  padding: 15px 22px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* =========================
+   STATS
+========================= */
+
+.stats-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  background: white;
+  color: black;
+  min-width: 250px;
+  text-align: center;
+  padding: 20px;
+  border-radius: 25px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.stat-card h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.stat-card p {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* =========================
+   TASK LIST
+========================= */
+
+.task-list-section {
+  margin-top: 40px;
+}
+
+#taskList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.task-item {
+  background: #b8e63f;
+  color: black;
+  border-radius: 50px;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  z-index: 1;
+}
+
+.task-left {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.task-title {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.task-title.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.task-category {
+  font-weight: 600;
+}
+
+.task-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.action-btn {
+  width: 55px;
+  height: 38px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  background: white;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.action-btn:hover {
+  transform: scale(1.1);
+}
+
+.complete-btn {
+  color: #6f42c1;
+}
+
+.edit-btn {
+  color: #0077ff;
+}
+
+.delete-btn {
+  color: #ff4d6d;
+}
+
+/* =========================
+   ASSIGNMENT CARDS
+========================= */
+
+.assignment-card {
+  margin-top: 50px;
+  background: #111;
+  border: 1px solid #222;
+  padding: 25px;
+  border-radius: 25px;
+}
+
+.assignment-card h2 {
+  margin-bottom: 20px;
+  color: #c8f040;
+}
+
+.attribute-demo {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.attribute-demo input {
+  flex: 1;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+}
+
+.attribute-demo button {
+  background: #c8f040;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+#attributeOutput {
+  margin-top: 20px;
+  line-height: 1.8;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  body {
+    padding: 15px;
+  }
+
+  .app-container {
+    padding: 25px;
+  }
+
+  .header h1 {
+    font-size: 2rem;
+  }
+
+  .stat-card {
+    width: 100%;
+    z-index: 1;
+  }
+
+  .task-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .task-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  #taskForm {
+    flex-direction: column;
+  }
+
+  #taskInput,
+  #category,
+  #addTaskBtn {
+    width: 100%;
+  }
+}

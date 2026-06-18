@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-theme="dark">
+    <!-- =========================
+         MAIN CONTAINER
+    ========================== -->
+
+    <div class="app-container">
+      <!-- Decorative Shapes -->
+
+      <div class="shape shape-top"></div>
+      <div class="shape shape-bottom"></div>
+
+      <!-- =========================
+             HEADER
+        ========================== -->
+
+      <header class="header">
+        <h1>TASK MANAGER</h1>
+
+        <button
+          id="themeToggle"
+          class="theme-btn"
+          data-theme-btn="true"
+          title="Toggle Theme"
+        >
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </header>
+
+      <!-- =========================
+             TASK FORM
+        ========================== -->
+
+      <section class="task-form-section">
+        <form id="taskForm">
+          <input
+            type="text"
+            id="taskInput"
+            placeholder="Enter Task..."
+            autocomplete="off"
+            value=""
+          />
+
+          <select id="category">
+            <option value="Work">Work</option>
+            <option value="Personal">Personal</option>
+            <option value="Study">Study</option>
+            <option value="Health">Health</option>
+          </select>
+
+          <button type="submit" id="addTaskBtn">ADD</button>
+        </form>
+      </section>
+
+      <!-- =========================
+             SEARCH & FILTER
+        ========================== -->
+
+      <section class="search-filter-section">
+        <input type="text" id="searchInput" placeholder="Search Task..." />
+
+        <select id="filterCategory">
+          <option value="All">All Categories</option>
+          <option value="Work">Work</option>
+          <option value="Personal">Personal</option>
+          <option value="Study">Study</option>
+          <option value="Health">Health</option>
+        </select>
+
+        <button id="clearAllBtn">Clear All</button>
+      </section>
+
+      <!-- =========================
+             STATS SECTION
+        ========================== -->
+
+      <section class="stats-container">
+        <div class="stat-card">
+          <h3>TOTAL TASKS</h3>
+          <p id="totalTasks">0</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>COMPLETED</h3>
+          <p id="completedTasks">0</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>REMAINING</h3>
+          <p id="remainingTasks">0</p>
+        </div>
+      </section>
+
+      <!-- =========================
+             TASK LIST
+        ========================== -->
+
+      <section class="task-list-section">
+        <div id="taskList">
+          <!-- Dynamic Tasks -->
+        </div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
